@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 230" width="880" height="230">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0817"/>
+      <stop offset="52%" stop-color="#1a1033"/>
+      <stop offset="100%" stop-color="#0d091d"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="78%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#9d4edd" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#5a189a" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0b0817" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff0a6"/>
+      <stop offset="45%" stop-color="#f2c14e"/>
+      <stop offset="100%" stop-color="#b87d1a"/>
+    </linearGradient>
+    <linearGradient id="lvlBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c77dff"/>
+      <stop offset="55%" stop-color="#f2c14e"/>
+      <stop offset="100%" stop-color="#4fd1c5"/>
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffe8a3" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="round">
+      <rect x="2" y="2" width="876" height="226" rx="16"/>
+    </clipPath>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="880" height="230" fill="url(#bg)"/>
+    <rect width="880" height="230" fill="url(#aura)"/>
+
+    <!-- Subtle arcane starfield -->
+    <g fill="#f2c14e" opacity="0.45">
+      <circle cx="65" cy="36" r="1.4"/><circle cx="190" cy="24" r="1"/>
+      <circle cx="330" cy="40" r="1.2"/><circle cx="485" cy="28" r="1.5"/>
+      <circle cx="560" cy="185" r="1.2"/><circle cx="410" cy="198" r="1"/>
+      <circle cx="135" cy="195" r="1.3"/><circle cx="830" cy="42" r="1.5"/>
+      <circle cx="842" cy="190" r="1.2"/>
+    </g>
+
+    <!-- Rotating Dark Magic Circle on the right -->
+    <g transform="translate(715, 115)">
+      <g opacity="0.92">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/>
+        <circle r="86" fill="none" stroke="url(#gold)" stroke-width="2" stroke-dasharray="10 5"/>
+        <circle r="76" fill="none" stroke="#c77dff" stroke-width="1.3" opacity="0.8"/>
+        <circle r="54" fill="none" stroke="url(#gold)" stroke-width="1.6"/>
+        <!-- Hexagram / Arcane Star -->
+        <polygon points="0,-74 64,37 -64,37" fill="none" stroke="url(#gold)" stroke-width="1.5" opacity="0.85"/>
+        <polygon points="0,74 64,-37 -64,-37" fill="none" stroke="#c77dff" stroke-width="1.5" opacity="0.85"/>
+        <!-- Rune ticks -->
+        <g stroke="url(#gold)" stroke-width="1.4" opacity="0.8">
+          <line x1="0" y1="-86" x2="0" y2="-76"/><line x1="0" y1="76" x2="0" y2="86"/>
+          <line x1="-86" y1="0" x2="-76" y2="0"/><line x1="76" y1="0" x2="86" y2="0"/>
+          <line x1="-61" y1="-61" x2="-54" y2="-54"/><line x1="54" y1="54" x2="61" y2="61"/>
+          <line x1="61" y1="-61" x2="54" y2="-54"/><line x1="-54" y1="54" x2="-61" y2="61"/>
+        </g>
+      </g>
+      <!-- Counter-rotating inner ring -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="16s" repeatCount="indefinite"/>
+        <circle r="36" fill="none" stroke="#4fd1c5" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.85"/>
+        <polygon points="0,-32 28,16 -28,16" fill="none" stroke="url(#gold)" stroke-width="1.1" opacity="0.7"/>
+      </g>
+      <!-- Center Dark Magician Emblem -->
+      <circle r="20" fill="#160c2e" stroke="url(#gold)" stroke-width="1.8" filter="url(#glow)"/>
+      <text x="0" y="6" text-anchor="middle" fill="url(#gold)" font-family="Georgia, serif" font-weight="bold" font-size="16" letter-spacing="1">42</text>
+    </g>
+
+    <!-- Left Duelist Identity -->
+    <g transform="translate(38, 36)">
+      <!-- Top pill -->
+      <rect x="0" y="0" width="252" height="24" rx="12" fill="#241447" stroke="#c77dff" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="14" y="16" fill="#e0b3ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="0.8">✦ DARK MAGICIAN · 1337 / 42</text>
+
+      <!-- Name -->
+      <text x="0" y="68" fill="url(#gold)" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="bold" letter-spacing="2" filter="url(#glow)">AYMAN KARIMI</text>
+
+      <!-- Login & Role -->
+      <text x="2" y="94" fill="#d8d4f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="0.6">
+        <tspan fill="#c77dff" font-weight="bold">akarimi</tspan>
+        <tspan fill="#7a7499">  |  </tspan>
+        <tspan fill="#f2c14e" font-weight="bold">4-Hire</tspan>
+        <tspan fill="#7a7499">  |  </tspan>
+        <tspan fill="#b8c0e0">1337 Software Engineering Student</tspan>
+      </text>
+
+      <!-- Duelist Level Bar -->
+      <text x="2" y="124" fill="#a8a2c8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="0.8">
+        DUELIST LEVEL <tspan fill="#fff0a6" font-weight="bold">2.64</tspan>   ·   MILESTONE 1 CLEARED   ·   NEXT: PYTHON CIRCLE
+      </text>
+      <rect x="0" y="133" width="460" height="10" rx="5" fill="#130d24" stroke="#3c2a66" stroke-width="1"/>
+      <rect x="1" y="134" width="294" height="8" rx="4" fill="url(#lvlBar)">
+        <animate attributeName="opacity" values="0.85;1;0.85" dur="3s" repeatCount="indefinite"/>
+      </rect>
+      <text x="470" y="142" fill="#f2c14e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="bold">64%</text>
+
+      <!-- Quote -->
+      <text x="2" y="166" fill="#9a93ba" font-family="Georgia, serif" font-style="italic" font-size="13">"The ultimate wizard in terms of algorithms and low-level C."</text>
+    </g>
+
+    <!-- Diagonal Shimmer Sweep -->
+    <rect x="-250" y="0" width="220" height="230" fill="url(#shimmer)" transform="skewX(-22)">
+      <animate attributeName="x" from="-250" to="1150" dur="6.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Outer Gold Frame + Corner Accents -->
+  <rect x="2" y="2" width="876" height="226" rx="16" fill="none" stroke="url(#gold)" stroke-width="2.2"/>
+  <rect x="8" y="8" width="864" height="214" rx="12" fill="none" stroke="#c77dff" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
