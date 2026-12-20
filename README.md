@@ -1,12 +1,16 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Ayman Karimi — Dark Magician Duelist Banner" width="100%" />
+  <a href="https://4-hire.github.io">
+    <img src="./assets/banner.svg" alt="Ayman Karimi — Dark Magician Duelist Banner" width="100%" />
+  </a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/42_Login-akarimi-7b2cbf?style=for-the-badge&logo=42&logoColor=f2c14e" alt="42 Login akarimi" />
   <img src="https://img.shields.io/badge/School-1337_Coding_School-1a1033?style=for-the-badge&logoColor=f2c14e" alt="1337 Coding School" />
   <img src="https://img.shields.io/badge/Level-2.64-f2c14e?style=for-the-badge&labelColor=1a1033" alt="Level 2.64" />
-  <img src="https://img.shields.io/badge/Theme-Dark_Magician-5a189a?style=for-the-badge&logoColor=fff" alt="Dark Magician" />
+  <a href="https://4-hire.github.io">
+    <img src="https://img.shields.io/badge/Duelist_Site-4--hire.github.io-4fd1c5?style=for-the-badge&labelColor=1a1033" alt="Live Duelist Portfolio" />
+  </a>
 </p>
 
 ---
@@ -18,7 +22,7 @@
 - 🧙‍♂️ **Ayman Karimi** (`akarimi` · **1337 / 42 Network** software engineering student)
 - ⚡ Focusing on **low-level C**, **algorithms**, and **clean memory management**
 - 🚀 **Milestone 1 Cleared** (`Push_swap 125/100` · `GNL 125/100`) — now entering the **Python Circle**
-- 🌐 **Interactive Duelist Portfolio Website** — *summoning soon on GitHub Pages!*
+- 🌐 **Interactive Duelist Portfolio:** **[4-hire.github.io ↗](https://4-hire.github.io)** *(3D holographic tilt & flip cards!)*
 
 ---
 
@@ -75,9 +79,11 @@
 ### 🔮 Summon / Connect
 
 <p align="center">
+  <a href="https://4-hire.github.io">
+    <img src="https://img.shields.io/badge/Duelist_Site-4--hire.github.io-4fd1c5?style=for-the-badge&labelColor=1a1033" alt="4-hire.github.io" />
+  </a>
+  &nbsp;
   <img src="https://img.shields.io/badge/LinkedIn-Coming_Soon-1a1033?style=for-the-badge&logo=linkedin&logoColor=f2c14e" alt="LinkedIn Coming Soon" />
   &nbsp;
   <img src="https://img.shields.io/badge/Instagram-Coming_Soon-1a1033?style=for-the-badge&logo=instagram&logoColor=c77dff" alt="Instagram Coming Soon" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Duelist_Site-Summoning_Soon-1a1033?style=for-the-badge&logo=vercel&logoColor=4fd1c5" alt="Website Coming Soon" />
 </p>
