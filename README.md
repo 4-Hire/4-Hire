@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="./assets/profile-banner.jpg" alt="AKARIMI // 4-Hire — KaibaCorp Duel Terminal OS v4.0 (Fur Hire Edition)" width="100%" />
+  <a href="https://4-hire-portfolio.vercel.app">
+    <img src="./assets/profile-banner.jpg" alt="AKARIMI // 4-Hire — KaibaCorp Duel Terminal OS v4.0 (Fur Hire Edition)" width="100%" />
+  </a>
 </p>
 
 <p align="center">
@@ -7,6 +9,9 @@
   <img src="https://img.shields.io/badge/Campus-1337_Ben_Guerir-39406b?style=for-the-badge&labelColor=0a0c18&color=f0c46c" alt="1337 Ben Guerir" />
   <img src="https://img.shields.io/badge/42cursus_Level-2.67-f0c46c?style=for-the-badge&labelColor=0a0c18" alt="Level 2.67" />
   <img src="https://img.shields.io/badge/Deck-Fur_Hire_(Equipped)-6366f1?style=for-the-badge&labelColor=0a0c18" alt="Fur Hire Theme" />
+  <a href="https://4-hire-portfolio.vercel.app">
+    <img src="https://img.shields.io/badge/Live_Portfolio-4--hire--portfolio.vercel.app-57d8ff?style=for-the-badge&labelColor=0a0c18" alt="Live Duel Terminal Portfolio" />
+  </a>
 </p>
 
 ---
@@ -18,6 +23,7 @@
 - **Duelist:** **Ayman Karimi** (`akarimi` / `4-Hire`) — Backend & Systems Engineering student at **1337 Ben Guerir (42 Network)**
 - **Focus:** Low-level **C**, **algorithms**, **memory management**, **Linux environments**, and **Python backend engineering**
 - **Progress:** **C Piscine `9.95`** (Aug 2025) → **Milestone 1 Cleared** (`push_swap 125/100` · `GNL 125/100` · `ft_printf 100/100` · `Libft 100/100`) → **Python Circle Active** (`Level 2.67`, `Python Module 00` validated `100/100`)
+- **Interactive Portfolio:** **[4-hire-portfolio.vercel.app ↗](https://4-hire-portfolio.vercel.app)** *(6 switchable Yu-Gi-Oh! archetype themes & 3D card inspector!)*
 
 ---
 
@@ -83,6 +89,10 @@
 ### `END PHASE // CONNECT`
 
 <p align="center">
+  <a href="https://4-hire-portfolio.vercel.app">
+    <img src="https://img.shields.io/badge/Live_Portfolio-4--hire--portfolio.vercel.app-57d8ff?style=for-the-badge&logo=vercel&logoColor=f0c46c&labelColor=0a0c18" alt="Live Portfolio" />
+  </a>
+  &nbsp;
   <a href="https://github.com/4-Hire">
     <img src="https://img.shields.io/badge/GitHub-4--Hire-6366f1?style=for-the-badge&logo=github&logoColor=f0c46c&labelColor=0a0c18" alt="GitHub 4-Hire" />
   </a>
